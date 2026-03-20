@@ -1,0 +1,77 @@
+<% layout('layouts/boilerplate.ejs') -%>
+<body>
+    <h1>Here is Edit Your Data For id -- <%= newData._id  %></h1>
+    <form class="needs-validation" novalidate action="/lists/<%=newData._id%>?_method=PATCH" method="post"
+        enctype="multipart/form-data">
+        <div>
+            <label class="form-label" for="list[title]">Title</label>
+            <input class="form-control" type="text" name="list[title]" value="<%= newData.title  %>" required >
+                    <div class="valid-feedback">
+                    Looks good!
+                    </div>
+                    <div class="invalid-feedback">
+                    Enter Valid Name
+                    </div>
+        </div>
+        
+        <br>
+        <div>
+            <label class="form-label" for="list[description]">Description</label>
+            <input class="form-control" type="text" name="list[description]" value="<%= newData.description  %>" required>
+<div class="valid-feedback">
+                    Looks good!
+                    </div>
+                    <div class="invalid-feedback">
+                    Enter Valid Description
+                    </div>
+       
+        </div>
+         <br>
+         <div>
+            <label class="form-label" for="list[price]">Price</label>
+            <input class="form-control" type="number" name="list[price]" value="<%= newData.price  %>" required>
+
+            <div class="valid-feedback">
+                    Looks good!
+                    </div>
+                    <div class="invalid-feedback">
+                    Enter Valid Price
+                    </div>
+    
+         </div>
+        <br>
+        <div>
+            <label class="form-label" for="list[location]">Location</label>
+             <input class="form-control" type="text" name="list[location]" value="<%= newData.location  %>"required>
+             <div class="valid-feedback">
+                    Looks good!
+                    </div>
+                    <div class="invalid-feedback">
+                    Enter Valid Location
+                    </div>
+       
+        </div>
+         <br>
+         <div>
+            <label class="form-label" for="list[country]">Country</label>
+             <input class="form-control" type="text" value="<%= newData.country%>" name="list[country]" required>
+
+             <div class="valid-feedback">
+                    Looks good!
+                    </div>
+                    <div class="invalid-feedback">
+                    Enter Valid Country
+                    </div>
+        
+         </div>
+        <br>
+        <div>
+            <label class="form-label" for="list[image]">New Image</label>
+             <input class="form-control" type="file" name="list[image]">
+
+        </div>
+        <button class="btn btn-success">Edit Listing</button>
+
+    </form>
+</body>
+</html>

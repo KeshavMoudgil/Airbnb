@@ -1,0 +1,73 @@
+<% layout('layouts/boilerplate.ejs') -%>
+
+<body>
+    <form action="/lists" class="needs-validation " novalidate method="post" enctype="multipart/form-data">
+        <div>
+            <label class="form-label" for="title">Title</label>
+            <input class="form-control" type="text" name="title" placeholder="Enter title" required>
+            <div class="valid-feedback">
+                    Looks good!
+                    </div>
+                    <div class="invalid-feedback">
+                    Enter Valid Name
+                    </div>
+        </div>
+        
+        <br>
+        <div>
+            <label class="form-label" for="description">Description</label>
+            <input class="form-control" type="text" name="description" placeholder="Enter description" required>
+            <div class="valid-feedback">
+                    Looks good!
+                    </div>
+                    <div class="invalid-feedback">
+                    Enter Valid Description
+                    </div>
+        </div>
+        <br>
+        <div>
+            <label class="form-label" for="price">Price</label>
+            <input class="form-control" type="number" name="price" placeholder="Enter price" required>
+            <div class="valid-feedback">
+                    Looks good!
+                    </div>
+                    <div class="invalid-feedback">
+                    Enter Valid Price
+                    </div>
+        </div>
+        
+        <br>
+        <div>
+            <label class="form-label" for="location">Location</label>
+            <input class="form-control" type="text" name="location" placeholder="Enter location" required>
+
+            <div class="valid-feedback">
+                    Looks good!
+                    </div>
+                    <div class="invalid-feedback">
+                    Enter Valid Location
+                    </div>
+        </div>
+        <br>
+        <div>
+            <label class="form-label" for="image">Image</label>
+            <input class="form-control" type="file" name="image">
+        </div>
+        
+        <br>
+        <div>
+            <label class="form-label" for="country">country</label>
+        </div>
+        <input class="form-control" type="text" placeholder="enter your country" name="country"
+        required>
+        <div class="valid-feedback">
+                    Looks good!
+                    </div>
+                    <div class="invalid-feedback">
+                    Enter Valid Country
+                    </div>
+        <br>
+        <button  class="btn btn-danger" >Create</button>
+    </form>
+</body>
+</html>

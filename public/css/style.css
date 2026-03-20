@@ -1,0 +1,86 @@
+nav{
+    background-color: white;
+    height: 5rem;
+    }
+.nav-link {
+    color: #222222 !important;
+}
+
+/* footer{
+    position: relative;
+    margin-bottom: 0px;
+    padding: 0.7rem , 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #222222;
+    color: white;
+} */
+
+.f-info {
+    display: flex;
+    background-color: #ebebeb;
+    align-items: center;
+    justify-content: center;
+    height: 8rem;
+
+}
+
+.social{
+    font-size: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.f-links{
+    margin-bottom: 2rem;
+}
+
+.f-tags{
+    margin-top: 2.25rem;
+}
+.content {
+   margin-right: -7.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3px 0 5px 0;
+}
+.f-tags a{
+  text-decoration: none;
+    font-size: 1rem;
+    align-items: center;
+    justify-content: center;
+    margin-left: 0.5rem;
+    color: black;
+    font-weight: 500;
+}
+
+.f-tags:hover a{
+    text-decoration:underline;
+   
+}
+.container{
+  display: flex !important;
+  align-items: center !important;
+  text-align: center !important;
+  padding: 2rem 3rem !important;
+}
+
+.card{
+    border: none !important;
+    padding:  0 !important;
+    margin-right: 3rem;
+    margin-top: 1rem !important;
+}
+
+.card-img-top{
+    border-radius: 1rem !important; 
+}
+
+.footer {
+    margin-bottom: 1px;
+    padding: 2px;
+}
